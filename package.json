@@ -59,7 +59,7 @@
     "azure-devops-ui": "^2.280.0",
     "diff": "^9.0.0",
     "diff2html": "^3.4.56",
-    "dompurify": "^3.4.16",
+    "dompurify": "^3.5.0",
     "graphology": "^0.26.0",
     "graphology-communities-louvain": "^2.0.2",
     "marked": "^18.1.0",
